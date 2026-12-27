@@ -1,0 +1,11 @@
+[Unit]
+Description=Box music: hold a card to the reader and its song plays
+
+[Service]
+EnvironmentFile=%h/.config/box-music/keys
+ExecStart=%h/Box-music/env/bin/python3 -u %h/Box-music/boxmusic.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
