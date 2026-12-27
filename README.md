@@ -2,9 +2,9 @@
 
 Put a card on the reader and its song starts playing on Spotify. It's a Raspberry Pi, a cheap RFID reader and a bit of Python, inspired by the record player: you pick a song by picking something up.
 
-<a href="film-2022.mp4"><img src="card.webp" width="800" alt="A hand holds a white card to the RFID reader on a Raspberry Pi, and the song changes from Just the Two of Us to 505"></a>
+<a href="https://cdn.jsdelivr.net/gh/Am1r8/Box-music@1981ba9/film-2022.mp4"><img src="card.webp" width="800" alt="A hand holds a white card to the RFID reader on a Raspberry Pi, and the song changes from Just the Two of Us to 505"></a>
 
-That's the one I built in 2022. [Watch it with sound](film-2022.mp4).
+That's the one I built in 2022. [Watch it with sound](https://cdn.jsdelivr.net/gh/Am1r8/Box-music@1981ba9/film-2022.mp4).
 
 ## Try it without a Pi
 
