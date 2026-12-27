@@ -1,0 +1,12 @@
+# card number, song link, name
+# 1 to 9 are pretend cards for trying Box music without a reader.
+# They play the nine songs I had on my cards in 2022.
+1 https://open.spotify.com/track/04CRi4s1n7IAlE916TXcTC Rocky Theme Song
+2 https://open.spotify.com/track/1nFtiJxYdhtFfFtfXBv06s Something In The Way
+3 https://open.spotify.com/track/7wEkkOzBlNHAJOfeQlkQUd Gomogoor
+4 https://open.spotify.com/track/1GJ8GTkPlM5ifnyzu8cbVh Bache Mahal
+5 https://open.spotify.com/track/58ge6dfP91o9oXMzq3XkIS 505
+6 https://open.spotify.com/track/1A45JvhIT39Ay2qriGXSUb Haminim Ke Hastim
+7 https://open.spotify.com/track/5GXeNbxOEbd7sKrbsVLVVx Innerbloom
+8 https://open.spotify.com/track/2XGt7VK5ObGjCXIshdtnql Daad
+9 https://open.spotify.com/track/5UMMPHPp6vRP6ghPpSUOzp CLOUDS
