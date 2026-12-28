@@ -1,6 +1,7 @@
 """Which card plays which song. Everything lives in cards.txt, one card per line."""
 from __future__ import annotations
 
+import os
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -67,5 +68,8 @@ def save_card(path: Path, card: str, song: Song) -> None:
 
     # Write a copy first, so pulling the plug halfway can't eat the card list.
     unfinished = path.with_suffix(".tmp")
-    unfinished.write_text("\n".join(kept) + "\n", encoding="utf-8")
+    with unfinished.open("w", encoding="utf-8") as file:
+        file.write("\n".join(kept) + "\n")
+        file.flush()
+        os.fsync(file.fileno())  # the SD card may otherwise swap the names before the text is on it
     unfinished.replace(path)
